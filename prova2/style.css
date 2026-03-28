@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+}
+body{
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    display: flex;
+    background-image: url(img/foto-de-praia.webp);
+    background-size: cover;
+    background-position: center;
+}
+.container{
+    width: 420px;
+    background-color:transparent;
+    border:2px solid rgba(91, 87, 87, 0.096);
+    border-radius: 15%;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    backdrop-filter: blur(20px);
+}
+.container h1{
+    color: black;
+    font-size: 36px;
+    text-align: center;
+}
+.input-nome input{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 5px 0;
+    background-color: transparent;
+    border: 2px solid rgba(91, 87, 87, 0.096);
+    outline: none;
+    font-size: 16px;
+    color: black;
+    padding: 20px 10px 20px 20px;
+    border-radius: 40px;
+   
+}
+.input-sobrenome input{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 10px 0;
+    background-color: transparent;
+    border: 2px solid rgba(91, 87, 87, 0.096);
+    outline: none;
+    font-size: 16px;
+    color: black;
+    padding: 20px 10px 20px 20px;
+    border-radius: 40px;
+}
+.input-nome input::placeholder{
+    color: black;
+}
+.input-sobrenome input::placeholder{
+    color: black;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 10px 0;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(91, 87, 87, 0.096);
+    outline: none;
+    font-size: 16px;
+    color: black;
+    padding: 20px 10px 20px 20px;
+    border-radius: 40px;
+}
+.input-box input::placeholder{
+    color: black;
+}
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: black;
+}
+.escolha{
+    color: black;
+    font-size: 16px;
+}
+select{
+    background-color: transparent;
+    border: 2px solid rgba(91, 87, 87, 0.096);
+    outline: none;
+    font-size: 16px;
+    color: black;
+    padding: 5px 5px 5px 5px;
+    border-radius: 40px;
+}
+.input-senha{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 10px 0;
+}
+.input-senha input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(91, 87, 87, 0.096);
+    outline: none;
+    font-size: 16px;
+    color: black;
+    padding: 20px 10px 20px 20px;
+    border-radius: 40px;
+}
+.input-senha input::placeholder{
+    color: black;
+}
+.input-senha i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: black;
+}
+.relembrar{
+    display: flex;
+    justify-content: space-between;
+    color: #000;
+    margin: 2px 0 5px;
+}
+.relembrar input{
+    accent-color: #000;
+    margin-right: 5px;
+}
+.relembrar a{
+    text-decoration: none;
+    color: #000;
+}
+.relembrar a:hover{
+    text-decoration: underline;
+}
+.loguin{
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border:none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 0 10px solid rgba(91, 87, 87, 0.096);
+}
+.loguin:hover{
+    background-color: transparent;
+    border: 2px solid rgba(91, 87, 87, 0.096);
+    color: #000;
+    transition: 0.5;
+}
+.registro-link{
+    font-size: 16px;
+    text-align: center;
+    margin: 20px 0 10px;
+    color: #000;
+}
+.registro-link a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+.registro-link a:hover{
+    text-decoration: underline;
+}
+
+
+
